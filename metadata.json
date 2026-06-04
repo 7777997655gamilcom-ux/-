@@ -1,0 +1,8 @@
+{
+  "name": "Al-Mohasib Al-Alami Scientific Calculator",
+  "description": "A modern, beautiful, and powerful scientific calculator with advanced mathematical functions and a sleek hardware-inspired interface.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
